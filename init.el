@@ -76,7 +76,8 @@
 	(ecl ("/usr/bin/ecl"))))
 
 ;;--- Forth stuff UwUr <3 <3 <3 ---
-(add-to-list 'load-path "/usr/share/emacs/site-lisp/gforth.el")
+(add-to-list 'load-path "/usr/share/emacs/site-lisp/")
+(autoload 'run-forth "gforth.el")
 (autoload 'forth-mode "gforth.el")
 (setq auto-mode-alist (cons '("\\.fs\\'" . forth-mode) 
                             auto-mode-alist))
