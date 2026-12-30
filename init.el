@@ -76,12 +76,11 @@
 	(ecl ("/usr/bin/ecl"))))
 
 ;;--- Forth stuff UwUr <3 <3 <3 ---
-(add-to-list 'load-path "/usr/share/emacs/site-lisp/")
-(autoload 'run-forth "gforth.el")
-(autoload 'forth-mode "gforth.el")
+(autoload 'forth-mode "gforth.el" nil t)
+(autoload 'run-forth "gforth.el" nil t)
 (setq auto-mode-alist (cons '("\\.fs\\'" . forth-mode) 
                             auto-mode-alist))
-(autoload 'forth-block-mode "gforth.el")
+(autoload 'forth-block-mode "gforth.el" nil t)
 (setq auto-mode-alist (cons '("\\.fb\\'" . forth-block-mode) 
                             auto-mode-alist))
 (add-hook 'forth-mode-hook (function (lambda ()
